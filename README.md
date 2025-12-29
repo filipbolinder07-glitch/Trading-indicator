@@ -1,0 +1,2 @@
+# Trading-indicator
+Trading indicator. 
